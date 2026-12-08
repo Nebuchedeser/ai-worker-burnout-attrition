@@ -1,0 +1,7 @@
+.DS_Store
+.ipynb_checkpoints/
+.venv/
+__pycache__/
+/ai_worker_burnout_attrition_2026.csv
+/output/
+/tmp/
